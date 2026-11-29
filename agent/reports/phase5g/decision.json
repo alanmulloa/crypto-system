@@ -1,5 +1,5 @@
 {
-  "as_of_ms": 1795937497685,
+  "as_of_ms": 1795984444338,
   "criteria": {
     "average_net_return_positive": null,
     "frozen_experiment_valid": true,
@@ -25,7 +25,7 @@
     "strategy_changes_allowed": false
   },
   "observed": {
-    "baseline_average_net_return_pct": -1.1663154862784528,
+    "baseline_average_net_return_pct": -0.8992153215182368,
     "candidate_average_net_return_pct": null,
     "candidate_matured": 0,
     "candidate_median_net_return_pct": null,
@@ -37,7 +37,7 @@
   "phase6_eligible": false,
   "reason": "Prospective sample is incomplete: 0 of 20 matured candidate observations.",
   "research_gate_passed": false,
-  "source_created_at": "2026-11-29T07:31:57.250609+00:00",
+  "source_created_at": "2026-11-29T20:34:25.824670+00:00",
   "thresholds": {
     "average_net_return_pct": "> 0",
     "median_net_return_pct": "> 0",

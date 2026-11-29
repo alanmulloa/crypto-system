@@ -1,13 +1,13 @@
 {
-  "as_of_ms": 1795937497685,
+  "as_of_ms": 1795984444338,
   "baseline": {
-    "average_net_return_pct": -1.1663154862784528,
+    "average_net_return_pct": -0.8992153215182368,
     "cohort": "baseline",
-    "matured": 5,
-    "median_net_return_pct": -0.3670786469662765,
+    "matured": 6,
+    "median_net_return_pct": -0.24835467988576732,
     "observations": 6,
-    "pending": 1,
-    "positive_return_rate_pct": 20.0
+    "pending": 0,
+    "positive_return_rate_pct": 33.33333333333333
   },
   "candidate": {
     "description": "XRPUSDT Mean Reversion WATCH BUY with 1h volume ratio <= 0.75",
@@ -28,7 +28,7 @@
   },
   "frozen_at_ms": 1794348615195,
   "metadata": {
-    "created_at": "2026-11-29T07:31:57.250609+00:00",
+    "created_at": "2026-11-29T20:34:25.824670+00:00",
     "lookback_days_for_indicators": 90,
     "phase": "5G-prospective",
     "public_binance_only": true,
@@ -113,12 +113,12 @@
       "entry_market_price": 0.9349,
       "entry_timestamp_ms": 1795874400000,
       "feature_value": 1.2827130873221704,
-      "gross_return_pct": null,
-      "net_return_pct": null,
-      "outcome_timestamp_ms": 1795960800000,
-      "positive_return": null,
+      "gross_return_pct": 0.7380468499304849,
+      "net_return_pct": 0.43628550228284324,
+      "outcome_timestamp_ms": 1795960799999,
+      "positive_return": true,
       "signal_timestamp_ms": 1795874399999,
-      "status": "PENDING",
+      "status": "MATURED",
       "symbol": "XRPUSDT"
     }
   ],
